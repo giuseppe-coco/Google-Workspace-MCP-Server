@@ -1,4 +1,5 @@
 # Google Workspace MCP Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/giuseppe-coco/Google-Workspace-MCP-Server)](https://archestra.ai/mcp-catalog/giuseppe-coco__google-workspace-mcp-server)
 
 A Model Context Protocol (MCP) server that acts as a secure bridge between your personal Google Workspace account (Gmail, Calendar, etc.) and any MCP-compatible AI client, such as Claude Desktop.
 
