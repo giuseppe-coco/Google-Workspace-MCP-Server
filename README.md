@@ -19,6 +19,10 @@ A Model Context Protocol (MCP) server that acts as a secure bridge between your 
     *   Update the entire content of an existing Google Doc.
     *   Manage your files by moving them to the bin or deleting them permanently.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/giuseppe-coco-google-workspace-mcp-server).
+
 ## Getting Started
 
 Follow these steps to set up the server and run the example AI agent.
